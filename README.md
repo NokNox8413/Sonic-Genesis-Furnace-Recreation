@@ -1,4 +1,4 @@
-Classic Sonic Furnace Recreation
+Classic Sonic Furnace Recreation by NokNox8413
 
 A collection of Furnace Tracker recreations of music from:
 Sonic 1
@@ -72,9 +72,12 @@ FlameDriver
 Provides source SMPS music data and driver information for Sonic 3D Blast.
 https://github.com/flamewing/flamedriver/tree/master
 
+Acknowledgments
+A special thank you to DGC Pictures Entertainment for providing information regarding instrument accuracy, composers, arrangers, and song metadata used throughout this project.
+A huge thank you to STD282 for sharing knowledge about SMPS music structure, explaining how SMPS commands map to Furnace Tracker, and for creating vgm2fur, which served as a valuable reference during the recreation process.
+Thank you as well to everyone else who shared information, answered questions, and offered guidance throughout the development of these recreations. Your knowledge and assistance were greatly appreciated.
+
 Notes
 This repository is a fan project intended for preservation, research, and educational purposes.
-
 All music, characters, and game assets belong to SEGA and their respective copyright holders.
-
 No ownership of the original compositions is claimed.
