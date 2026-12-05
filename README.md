@@ -1,0 +1,79 @@
+Classic Sonic Furnace Recreation
+A collection of Furnace Tracker recreations of music from:
+Sonic 1
+Sonic 2
+Sonic 3
+Sonic & Knuckles
+Sonic 3 Prototype
+Sonic 3D Blast (Genesis)
+
+All projects are designed to be as accurate as possible to the original Sega Genesis / Mega Drive music, with note data, instruments, samples, timing, and playback behavior referenced directly from SMPS source material where available.
+
+Requirements
+These projects are intended for the latest nightly build of Furnace Tracker.
+Nightly builds can be obtained from the official Furnace repository:
+[https://github.com/tildearrow/furnace](https://nightly.link/tildearrow/furnace/workflows/build/master)
+
+Accuracy
+Music data was reconstructed and verified using original SMPS data, disassemblies, VGM logging, and Genesis hardware-accurate emulation.
+
+Special attention was given to:
+FM instrument accuracy
+PSG note mapping
+PSG noise channel behavior
+DAC sample rates
+Tempo matching
+Loop accuracy
+Channel allocation
+Driver-specific playback behavior
+Tools Used
+Conversion Utilities
+VGM Tools
+Used for extracting and converting VGM music data.
+https://vgmrips.net/wiki/VGM_Tools
+
+SMPS Optimizer
+Used for optimizing SMPS music data prior to analysis.
+https://sonicresearch.org/community/index.php?threads/smps-optimizer.3001/
+
+SMPS2ASM
+Used for converting SMPS binaries into readable assembly source code.
+https://forums.sonicretro.org/threads/smps2asm-and-improved-s-k-driver.26876/
+
+VGM2FUR
+Used as a reference and conversion aid for Furnace projects.
+https://github.com/std282/vgm2fur
+
+Testing
+Kega Fusion 3.64
+Genesis/Mega Drive emulator used for playback comparisons.
+https://segaretro.org/Kega_Fusion
+
+BlastEm (Nightly Builds for viewing oscilloscope)
+Used for hardware-accurate playback verification.
+https://www.retrodev.com/blastem/
+
+AMPS Documentation
+Used for identifying and matching SMPS tempo values and playback behavior.
+https://github.com/Awuwunya/AMPS
+
+Source References
+Sonic 1 Disassembly
+https://github.com/sonicretro/s1disasm/tree/AS
+
+Sonic 2 Disassembly
+https://github.com/sonicretro/s2disasm
+
+Sonic 3 & Knuckles Disassembly
+https://github.com/sonicretro/skdisasm/tree/master
+
+FlameDriver
+Provides source SMPS music data and driver information for Sonic 3D Blast.
+https://github.com/flamewing/flamedriver/tree/master
+
+Notes
+This repository is a fan project intended for preservation, research, and educational purposes.
+
+All music, characters, and game assets belong to SEGA and their respective copyright holders.
+
+No ownership of the original compositions is claimed.
