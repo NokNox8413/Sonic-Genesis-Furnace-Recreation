@@ -13,7 +13,7 @@ All projects are designed to be as accurate as possible to the original Sega Gen
 ## Requirements
 These projects are intended for the latest nightly build of Furnace Tracker.
 Nightly builds can be obtained from the official Furnace repository:
-[https://github.com/tildearrow/furnace](https://nightly.link/tildearrow/furnace/workflows/build/master)
+https://nightly.link/tildearrow/furnace/workflows/build/master
 
 ## Accuracy
 Music data was reconstructed and verified using original SMPS data, disassemblies, VGM logging, and Genesis hardware-accurate emulation.
@@ -65,7 +65,7 @@ https://github.com/sonicretro/s1disasm/tree/AS
 Sonic 2 Disassembly
 https://github.com/sonicretro/s2disasm
 
-Sonic 3 & Knuckles Disassembly
+Sonic 3/Sonic & Knuckles Disassembly
 https://github.com/sonicretro/skdisasm/tree/master
 
 FlameDriver
