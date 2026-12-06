@@ -7,9 +7,9 @@ Available in This Repository
 - Sonic & Knuckles
 
 In Development
-- Sonic the Hedgehog 2
 - Sonic 3 Prototype
 - Sonic 3D Blast (Genesis)
+- Sonic the Hedgehog 2
 
 Progress Update
 The primary focus of the project is currently the completion of the Sonic 3 & Knuckles Furnace recreations. Most files have already been recreated, with only a small amount of verification, cleanup, and refinement remaining before the set is considered complete.
