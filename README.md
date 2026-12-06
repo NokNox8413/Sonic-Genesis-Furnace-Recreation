@@ -1,6 +1,21 @@
 # Classic Sonic Furnace Recreation by NokNox8413
 
-A collection of Furnace Tracker recreations of music includes:
+## Current Status:
+Available in This Repository
+- Sonic the Hedgehog
+- Sonic the Hedgehog 3
+- Sonic & Knuckles
+
+In Development
+- Sonic the Hedgehog 2
+- Sonic 3 Prototype
+- Sonic 3D Blast (Genesis)
+
+Progress Update
+The primary focus of the project is currently the completion of the Sonic 3 & Knuckles Furnace recreations. Most files have already been recreated, with only a small amount of verification, cleanup, and refinement remaining before the set is considered complete.
+Additional projects for Sonic 2, Sonic 3 Prototype, and Sonic 3D Blast will continue to be added as development progresses.
+
+## A collection of Furnace Tracker recreations of music includes:
 Sonic 1,
 Sonic 2,
 Sonic 3,
