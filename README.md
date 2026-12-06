@@ -1,4 +1,4 @@
-# Classic Sonic Furnace Recreation by NokNox8413
+# Sonic Genesis Furnace Recreation by NokNox8413
 
 ## Current Status:
 Available in This Repository
