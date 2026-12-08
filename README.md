@@ -23,11 +23,11 @@ Sonic & Knuckles,
 Sonic 3 Prototype,
 Sonic 3D Blast (Genesis)
 
-All projects are designed to be as accurate as possible to the original Sega Genesis / Mega Drive music, with note data, instruments, samples, timing, and playback behavior referenced directly from SMPS source material where available.
+All recreations are designed to be as accurate as possible to the original Sega Genesis / Mega Drive music, with note data, instruments, samples, timing, and playback behavior referenced directly from SMPS source material where available.
 
 ## Requirements
-These projects are intended for the latest nightly build of Furnace Tracker.
-Nightly builds can be obtained from the official Furnace repository:
+Warning: These recreations are intended for the **latest Furnace Tracker nightly build**. They may not open correctly in stable releases due to the use of newer features and format changes.
+Nightly builds can be downloaded from the official Furnace repository:
 https://nightly.link/tildearrow/furnace/workflows/build/master
 
 ## Accuracy
@@ -65,7 +65,7 @@ Kega Fusion 3.64
 Genesis/Mega Drive emulator used for playback comparisons.
 https://segaretro.org/Kega_Fusion
 
-BlastEm (Nightly Builds for viewing oscilloscope)
+BlastEm (Nightly Build for viewing oscilloscope)
 Used for hardware-accurate playback verification.
 https://www.retrodev.com/blastem/
 
